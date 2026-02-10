@@ -88,4 +88,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Thank you for using PyCostOptiCap! We hope this project helps you optimize your infrastructure costs effectively. If you have any questions or encounter issues, please feel free to open an issue on GitHub or contact us at [rcloudloud@gmail.com].
+Thank you for using PyCostOptiCap! We hope this project helps you optimize your infrastructure costs effectively. If you have any questions or encounter issues, please feel free to open an issue on GitHub or contact us at [rajeshr.rajeshnet@gmail.com].
