@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyCostOptiCap - Cloud Cost Optimization</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f5f5f5;
+        }
+        h1 { color: #333; }
+        .upload-form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        label { font-weight: bold; display: block; margin-bottom: 8px; }
+        input[type="file"] { margin-bottom: 16px; }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover { background-color: #45a049; }
+        .info {
+            margin-top: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>PyCostOptiCap</h1>
+    <p>Infrastructure Cloud Cost Optimization Model</p>
+    <div class="upload-form">
+        <form action="/drawChart" method="POST" enctype="multipart/form-data">
+            <label for="file">Upload CSV Data File:</label>
+            <input type="file" id="file" name="file" accept=".csv" required>
+            <br>
+            <button type="submit">Analyze Costs</button>
+        </form>
+        <div class="info">
+            <p>CSV must contain columns: <strong>HOST #</strong>, <strong>CPU #</strong>, <strong>DataBase SIZE TB</strong>, <strong>Total Y Cost</strong></p>
+        </div>
+    </div>
+</body>
+</html>

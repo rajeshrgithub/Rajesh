@@ -1,0 +1,7 @@
+flask
+pandas
+numpy
+tensorflow
+matplotlib
+mpld3
+pygal
